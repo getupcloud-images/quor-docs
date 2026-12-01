@@ -9,7 +9,7 @@ keywords: catálogo de imagens de containers, imagens Quor, imagens seguras, ver
 
 A seção Browse images exibe o catálogo de imagens em formato de cards, permitindo a identificação rápida e o acesso à porcentagem de redução de vulnerabilidades em relação a imagem pública.
 
-![Imagens](assets/catalog/explore-images.png)
+![Imagens](assets/catalog/explore-images-pt.png)
 
 Para cada imagem, tem-se a seguintes ações disponíveis:
 
